@@ -5,7 +5,7 @@
 
 ## ⚙️ Variables d’environnement
 
-À définir dans un fichier  `.env`:  
+Copier dans un ficher `.env` ce qui se trouve dans `.env.example`:  
 
 # Fontend
 - **`NEXT_PUBLIC_CHAT_API_URL`** : URL pour appeler l’API FastAPI  
