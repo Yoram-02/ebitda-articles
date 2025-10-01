@@ -1,0 +1,24 @@
+# Node.js (frontend)
+frontend/node_modules/
+frontend/.next/
+frontend/.env
+
+# Python (backend)
+python-service/__pycache__/
+python-service/.venv/
+python-service/env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Prisma
+frontend/prisma/dev.db
+frontend/prisma/dev.db-journal
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Logs
+*.log

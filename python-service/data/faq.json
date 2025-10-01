@@ -1,0 +1,52 @@
+[
+    {
+      "id": "faq#ebitda",
+      "q": "Qu'est-ce que l'EBITDA ?",
+      "a": "L'EBITDA est un indicateur de performance opérationnelle avant intérêts, impôts, dépréciations et amortissements."
+    },
+    {
+      "id": "faq#marge-brute", 
+      "q": "Qu'est-ce que la marge brute ?",
+      "a": "La marge brute mesure la part du chiffre d'affaires restant après le coût des ventes, utile pour suivre la performance commerciale et pricing."
+    },
+    {
+      "id": "faq#cash-flow",
+      "q": "Qu'est-ce que le cash-flow ?",
+      "a": "Le cash-flow représente les flux de trésorerie générés par l'activité de l'entreprise, essentiel pour sa liquidité."
+    },
+    {
+      "id": "faq#roi",
+      "q": "Comment calculer le ROI ?",
+      "a": "ROI = (Gain de l'investissement - Coût de l'investissement) / Coût de l'investissement × 100"
+    },
+    {
+      "id": "faq#bilan",
+      "q": "Qu'est-ce qu'un bilan comptable ?",
+      "a": "Le bilan présente la situation patrimoniale de l'entreprise à une date donnée (actif, passif, capitaux propres)."
+    },
+    {
+      "id": "faq#compte-resultat",
+      "q": "Qu'est-ce que le compte de résultat ?",
+      "a": "Il retrace les produits et charges sur une période pour déterminer le résultat net (bénéfice ou perte)."
+    },
+    {
+      "id": "faq#fonds-roulement",
+      "q": "Qu'est-ce que le fonds de roulement ?",
+      "a": "Le FR représente les ressources stables disponibles pour financer le cycle d'exploitation de l'entreprise."
+    },
+    {
+      "id": "faq#seuil-rentabilite",
+      "q": "Comment calculer le seuil de rentabilité ?",
+      "a": "Seuil = Charges fixes / (1 - Charges variables / Chiffre d'affaires), exprimé en volume ou valeur."
+    },
+    {
+      "id": "faq#amortissement",
+      "q": "Qu'est-ce que l'amortissement comptable ?",
+      "a": "L'amortissement constate la dépréciation des immobilisations due à l'usure et au temps."
+    },
+    {
+      "id": "faq#ratio-liquidite",
+      "q": "Qu'est-ce que le ratio de liquidité ?",
+      "a": "Il mesure la capacité de l'entreprise à honorer ses dettes à court terme avec ses actifs circulants."
+    }
+  ]
